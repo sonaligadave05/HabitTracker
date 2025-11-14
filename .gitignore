@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Django static & media
+/staticfiles/
+/media/
+
+# Local settings
+*.env
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# SQLite (not used but safe to ignore)
+db.sqlite3
+
+# Logs
+*.log
